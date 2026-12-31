@@ -45,8 +45,9 @@ npm run icon       # vuelve a dibujar los iconos
 
 ## Instalar
 
-En Kino ▸ Plugins ▸ **+**, tipo **Kino**, escribe `xuper-plugin/kino-plugin-megaplay` y pulsa **Agregar**. También aparece
-en «De la comunidad». Sin internet: `npm run package` y en Kino ▸ Plugins ▸ + ▸ "Importar plugin desde un archivo".
+En Kino: **Plugins ▸ Agregar plugins ▸ +** (en la TV, **Ajustes ▸ Plugins ▸ +**), escribe `xuper-plugin/kino-plugin-megaplay` y pulsa
+**Agregar**. También puedes buscarlo por su nombre en **Agregar plugins**. Sin internet: `npm run package` y, en la misma ventana del **+**,
+"Importar plugin desde un archivo".
 
 Cada quien es responsable del plugin que instala: Kino solo lista los plugins de la comunidad.
 
@@ -61,6 +62,6 @@ Japanese animation, series and movies, subtitled (Spanish and other languages) o
 (`kino.tmdb`, no key of its own); the episodes come from Megaplay, found by AniList id and episode number. It has its own
 screen (tabs, banner slider, rows, search with history, title page with cast and seasons), a section, genre categories,
 Home rows, the preferred audio with the other as an alternative copy, up to 30 subtitle languages and intro/credits skip
-marks. Install it in Kino ▸ Plugins ▸ + with the address `xuper-plugin/kino-plugin-megaplay`. Build with `npm run build`,
-test with `npm test`, package with `npm run package` (a `.kinoplugin` file for Kino ▸ Plugins ▸ + ▸ "Import plugin from a
+marks. Install it in Kino ▸ Plugins ▸ Add plugins ▸ + with the address `xuper-plugin/kino-plugin-megaplay`. Build with `npm run build`,
+test with `npm test`, package with `npm run package` (a `.kinoplugin` file for Kino ▸ Plugins ▸ Add plugins ▸ + ▸ "Import plugin from a
 file").
