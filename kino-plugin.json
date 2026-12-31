@@ -6,6 +6,7 @@
   "streamHosts": "any",
   "entry": "plugin.js",
   "icon": "icon.png",
+  "screenshots": ["previews/1.jpg", "previews/2.jpg", "previews/3.jpg"],
   "description": "Anime japonés subtitulado al español y otros idiomas, o doblado: series y películas con pantalla propia, el catálogo de TMDB y los episodios de Megaplay",
   "author": "xuper-plugin",
   "homepage": "https://github.com/xuper-plugin/kino-plugin-megaplay",
